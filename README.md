@@ -118,6 +118,3 @@ python generate_animation.py
 - [PyTorch3D 官方文档](https://pytorch3d.org/)
 - [Fit Textured Mesh Tutorial](https://github.com/facebookresearch/pytorch3d/tree/main/docs/tutorials)
 
-## License
-
-This project is based on PyTorch3D tutorials from Meta Platforms, Inc.
